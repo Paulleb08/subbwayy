@@ -54,7 +54,7 @@ for img, titre, desc in (
         ("crop_helice.png", "Adaptateur hélice",
          "Embout de mesure avec une hélice à l'intérieur, utilisé pour le protocole 3.")):
     d.add_heading(titre, 2)
-    d.add_picture(os.path.join(ICI, "schemas", img), width=Cm(8))
+    d.add_picture(os.path.join(ICI, "schemas", img), width=Cm(10))
     d.add_paragraph(desc)
 
 docx = os.path.join(ICI, "protocole_experimental.docx")
